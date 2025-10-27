@@ -8,7 +8,7 @@ It ensures that sensitive data remains secure and that all employees follow cons
 2.1 All company data must be classified as one of the following:
 - **Public** – Information approved for external release.
 - **Internal** – Operational data not meant for public sharing.
-- **Confidential** – Data containing PII, PCI, PHI, or internal financial details.
+- **Confidential** – Data containing SSNs, CCNs, Social Security Numbers, PII, PCI, PHI, or internal financial details.
 - **Restricted** – Data whose unauthorized disclosure could cause severe harm to the organization.
 
 ## 3. Transmission & Storage
