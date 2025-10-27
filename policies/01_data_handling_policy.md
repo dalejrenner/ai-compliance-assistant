@@ -13,7 +13,7 @@ It ensures that sensitive data remains secure and that all employees follow cons
 
 ## 3. Transmission & Storage
 3.1 All **Confidential** and **Restricted** data must be encrypted both **in transit** and **at rest**.  
-3.2 Sending **Confidential** or **Restricted** data via email or instant messaging **without encryption** is **strictly prohibited**.  
+3.2 Sending **Confidential** or **Restricted** data via email or instant messaging is strictly prohibited.  
 3.3 Public or Internal data may be shared via standard communication channels, provided it does not contain PII or security-sensitive content.
 
 ## 4. Access Control
